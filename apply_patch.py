@@ -2,7 +2,7 @@
 """Apply the English patch.  Usage: python3 apply_patch.py ORIGINAL.bin PATCH.ppf OUTPUT.bin
 Never changes the original; also writes OUTPUT.cue.  Checks the original's SHA-1 first."""
 import sys,os,struct,hashlib,shutil
-SRC='e806b6c0ba8654e0367103031db8deeadceeca6a';DST='f87e371e588a33b260be520e2829ead4f9017456'
+SRC='e806b6c0ba8654e0367103031db8deeadceeca6a';DST='898ca6d9fc6976e869dc633bd09601f27c917119'
 def sha(p):
     h=hashlib.sha1()
     with open(p,'rb') as f:
