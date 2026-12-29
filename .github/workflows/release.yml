@@ -1,0 +1,19 @@
+# Publishes a release with the patch attached when a version tag (such as v1.0) is pushed.
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$TAG" "patch/hoshi-de-hakken-tamagotchi-english-$TAG.ppf" apply_patch.py \
+            --verify-tag --title "$TAG: English translation" \
+            --notes "English translation patch for Hoshi de Hakken!! Tamagotchi (PS1, SLPS-01250). You need your own copy of the Japanese game; no game files are included. See the [README](https://github.com/$GITHUB_REPOSITORY#how-to-play) for instructions, checksums and known issues."
