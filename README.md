@@ -47,9 +47,9 @@ FILE "Hoshi de Hakken!! Tamagotchi (English).bin" BINARY
 
 If you have Python 3, you can download this whole repository and use the included script instead. It checks your disc image, applies the patch and makes the `.cue`:
 
-    python3 apply_patch.py "Original.bin" patch/hoshi-de-hakken-tamagotchi-english-v1.0.ppf "Hoshi de Hakken!! Tamagotchi (English).bin"
+    python3 apply_patch.py "Original.bin" patch/hoshi-de-hakken-tamagotchi-english-v1.1.ppf "Hoshi de Hakken!! Tamagotchi (English).bin"
 
-The patched file should be 200,277,504 bytes with CRC32 `07DF841E` and SHA-1 `032c392e3500a413ab23ad8573dfcad2639cdffe`. A PPF patch cannot check your file by itself, so compare the numbers if something goes wrong.
+The patched file should be 200,277,504 bytes with CRC32 `D5FFA3CA` and SHA-1 `f87e371e588a33b260be520e2829ead4f9017456`. A PPF patch cannot check your file by itself, so compare the numbers if something goes wrong.
 
 ## Testing
 
@@ -68,6 +68,7 @@ Found a bug or some leftover Japanese? Please open an [issue](../../issues) and 
 
 ## Changes
 
+- **v1.1:** Cleaned up small flaws in the title logo, the Carnival heading, "Choose a Tamagotchi" and "What's this?!".
 - **v1.0:** First public release.
 
 ## Credits
